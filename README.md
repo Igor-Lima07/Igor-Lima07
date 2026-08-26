@@ -1,6 +1,6 @@
-## Olá! Eu sou o Igor Lima, estudante de programção e TI!
+## Olá! Eu sou o Igor Lima, estudante de programação e TI!
 
-- 💻 Atualmente estou procurando trabalho na area de TI e cursando ADS na FATEC de Carapicuiba
+- 💻 Cursando ADS na FATEC de Carapicuiba
 - ☕ Estudando Java
 - 🖌️ Estudando Design Web
 
